@@ -228,4 +228,4 @@ Released under the [MIT License](LICENSE) — free for personal and commercial u
 
 ---
 
-Built by [@mrhealer78](https://github.com/mrhealer78) for the security research community.
+Built by [@lukhameen](https://github.com/lukhameen) for the security research community.
