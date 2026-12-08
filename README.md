@@ -1,4 +1,12 @@
-# ProxyAI - Universal SSL Bypass Proxy with AI Integration
+# ProxyAI
+
+**Universal SSL-bypass proxy for Android with AI (MCP) integration**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Android](https://img.shields.io/badge/Android-5.0%2B-3DDC84?logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Claude-D97757)
 
 A free, open-source Android proxy app that captures all HTTP/HTTPS traffic with automatic SSL pinning bypass, streams to your PC, and integrates with AI assistants via MCP.
 
@@ -43,10 +51,9 @@ Server will show:
 - Web UI: `http://0.0.0.0:8765/ui`
 
 ### 2. Build Android App
+Open the `android-app/` folder in **Android Studio**, let Gradle sync, then **Build → Build APK(s)**. Install it on your phone:
 ```bash
-cd android-app
-./gradlew assembleDebug
-adb install app/build/outputs/apk/debug/app-debug.apk
+adb install android-app/app/build/outputs/apk/debug/app-debug.apk
 ```
 
 ### 3. Connect
@@ -201,14 +208,24 @@ Result: List of found secrets with context
 - Python 3.8+
 - mcp package
 
-## License
+## ⚠️ Legal & Responsible Use
 
-MIT License - Free for personal and commercial use.
+ProxyAI is built for **security research, authorised penetration testing, and debugging your own apps**.
+Only intercept traffic from devices and apps you own or have explicit written permission to test.
+You are responsible for complying with all applicable laws. The authors accept no liability for misuse.
 
 ## Contributing
 
-Pull requests welcome! 
+Pull requests are welcome! For big changes, please open an issue first to discuss what you would like to change.
 
-## Credits
+1. Fork the repo
+2. Create a branch: `git checkout -b feature/my-feature`
+3. Commit your changes and open a pull request
 
-Built for the security research community.
+## License
+
+Released under the [MIT License](LICENSE) — free for personal and commercial use.
+
+---
+
+Built by [@mrhealer78](https://github.com/mrhealer78) for the security research community.
